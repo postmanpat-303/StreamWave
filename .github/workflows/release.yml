@@ -127,6 +127,7 @@ jobs:
           cat "$RUNNER_TEMP/run.log"
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: StreamWave-macos-universal
           path: |
             dist/*
